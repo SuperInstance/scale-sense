@@ -1,0 +1,21 @@
+[package]
+name = "scale-sense"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Name whether a per-tensor f32 NVFP4 scale is a multiplier or a divisor and refuse a mix."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/scale-sense"
+homepage = "https://github.com/SuperInstance/scale-sense"
+keywords = ["nvfp4", "scale", "sense"]
+categories = ["science"]
+
+[lib]
+name = "scale_sense"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
