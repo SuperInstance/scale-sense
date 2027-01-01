@@ -181,10 +181,7 @@ mod tests {
 
     #[test]
     fn origin_tile_global_scale_is_named_divisor() {
-        assert_eq!(
-            origin_tile_global_scale_is_divisor(),
-            ScaleSense::Divisor
-        );
+        assert_eq!(origin_tile_global_scale_is_divisor(), ScaleSense::Divisor);
     }
 
     #[test]

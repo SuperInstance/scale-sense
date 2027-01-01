@@ -1,6 +1,6 @@
 use scale_sense::{
-    apply, name_scale, origin_tile_global_scale_is_divisor, receipt,
-    refuse_divisor_as_multiplier, ScaleSense, SenseError,
+    apply, name_scale, origin_tile_global_scale_is_divisor, receipt, refuse_divisor_as_multiplier,
+    ScaleSense, SenseError,
 };
 
 /// First falsifier: named multiply scale `S` and named divide scale `1/S`
